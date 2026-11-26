@@ -1,51 +1,177 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 12 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:515.ishaansingh@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 46 753.3298 159.1064 763.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://beastb.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 166.4456 753.3298 235.904 763.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 1118 >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728)
+>> /Border [ 0 0 0 ] /Rect [ 243.2432 753.3298 329.8264 763.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/ishaansingh728/)
+>> /Border [ 0 0 0 ] /Rect [ 337.1656 753.3298 459.4416 763.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/ripple)
+>> /Border [ 0 0 0 ] /Rect [ 46 654.8698 75.3376 666.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/FogLink)
+>> /Border [ 0 0 0 ] /Rect [ 46 565.3698 83.3344 576.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/EzPC)
+>> /Border [ 0 0 0 ] /Rect [ 46 487.8698 258.3136 499.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/urban-heat-intelligence-platform)
+>> /Border [ 0 0 0 ] /Rect [ 46 434.3698 194.3008 445.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/chat-wrapped)
+>> /Border [ 0 0 0 ] /Rect [ 46 380.8698 111.0688 392.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/bittorrent-from-scratch)
+>> /Border [ 0 0 0 ] /Rect [ 46 327.3698 180.9568 338.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/beastb728/emergent-language)
+>> /Border [ 0 0 0 ] /Rect [ 46 297.8698 163.888 309.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://codeforces.com/profile/specialcoin)
+>> /Border [ 0 0 0 ] /Rect [ 202.057 149.0898 246.571 159.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 13 0 R 14 0 R 
+  15 0 R 16 0 R ] /Contents 21 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+18 0 obj
+<<
+/PageMode /UseNone /Pages 20 0 R /Type /Catalog
+>>
+endobj
+19 0 obj
+<<
+/Author (Ishaan Singh) /CreationDate (D:20261125215246+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261125215246+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (Ishaan Singh - Resume) /Trapped /False
+>>
+endobj
+20 0 obj
+<<
+/Count 1 /Kids [ 17 0 R ] /Type /Pages
+>>
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3482
+>>
 stream
-BT /F2 20 Tf 56 780 Td (Ishaan Singh) Tj ET
-BT /F1 11 Tf 56 752 Td (B.Tech Computer Science, The LNM Institute of Information Technology, Jaipur  |  Class of 2028) Tj ET
-BT /F1 11 Tf 56 733 Td (515.ishaansingh@gmail.com  |  github.com/beastb728  |  linkedin.com/in/ishaansingh728) Tj ET
-BT /F2 13 Tf 56 704 Td (PLACEHOLDER RESUME) Tj ET
-BT /F1 11 Tf 56 683 Td (This is a mock file. Replace public/resume.pdf with your real resume.) Tj ET
-BT /F2 13 Tf 56 654 Td (Education) Tj ET
-BT /F1 11 Tf 56 633 Td (B.Tech, Computer Science and Engineering - LNMIIT Jaipur \(2024 - 2028\)) Tj ET
-BT /F2 13 Tf 56 604 Td (Interests) Tj ET
-BT /F1 11 Tf 56 583 Td (AI and Machine Learning, LLMs and AI Agents, Multi-Agent Systems, Emergent Communication,) Tj ET
-BT /F1 11 Tf 56 564 Td (Backend and Systems Engineering, Data Structures and Algorithms, Applied Research) Tj ET
-BT /F2 13 Tf 56 535 Td (Projects) Tj ET
-BT /F1 11 Tf 56 514 Td ([ to be added ]) Tj ET
-BT /F2 13 Tf 56 485 Td (Experience) Tj ET
-BT /F1 11 Tf 56 464 Td ([ to be added ]) Tj ET
-BT /F2 13 Tf 56 435 Td (Skills) Tj ET
-BT /F1 11 Tf 56 414 Td ([ to be added ]) Tj ET
-endstream
+Gb!;f;1%$,&q05PR$[ccoI^^0J:[FU-6u<k9@C2Om69T"(]dfNb:B&YqQRa5SrnRh$T,Cc[qYFk,dAq\7Pj4t)9XB<?bZCY`C.a03dftO+&HlHI]ZMC?AD:&0E-FZ0CGoqe7^Zhc"=#5-ZGd=L%s8mMV"fWI=/D:^>C1tH@`p1ebE/0`>C\0^uM\P.Z\srOc>&cW2l*/pa,V4U>CBE\p*rG@`nO^atGE%eMV,#kH"eK/$Gi1eci[2nk-;2^e/u4_HI&6[;%5]6eG';a-E6T`mcnd3mFLtDPUeU8J9-q:6Uf4UpRA77%LC%Mi/YT-<*%6F;)FnD(W&P$s)Npc/MN#E^hESO&_#hP(=6m(KpJS]FmHulX:/OnbcFDNH8m6qt5heT$>omruK'Fkt5Jq2uC>>(If4MD&p2@7@*Zu\'d`D=%&K@I`RYoa4!5AG?Bg\#b$er<NBXS#:a`RWoS-D+3X1uD*t_=*o8u<fXaFcHW+b36!)28Au4q;.36iJLK&l89!Y]o1E%0"fJJU#BS`'GAZoD=7bV]^oqk/DV7t0a(B:nMkk*qsp/1;<mFC(H]V&/.c/uPE`=*5!]Y!\li.:nm";ZS]ld!SU(mL#6RD#ld,X^F!\]U%nS66X7>S`6&R=mOs';Nfc?<X/`mKM,Bpb&KuXnuSn)D8Su8hI,k%K*%]=IF/)fYHq*&<fEDEdqdnH#q2p=ms)uGM)K;r;A<Gor5@-]`j"Q^'S6FG!?C>ldl"6Z$-*Fm;Joi??bjKojBAU+!,1O!pX\#<e7Y!-f1m\eZo1<>ttX[\/U<-#eq)^%[q_8<-BLed_%siAY5!["(b)Hd_.9\ot4pR1d6;6FnOq26h^LEeG'B,$=D;q8i,t+MdYV-%9J+lH#7Jm#0lNdKs1>nk4MI'j450ad;UF?_Y'&(`DEdcOc7I_FFh/=`1EAd@kC!a,FRXl.gq:Nadf_/F-G%:3IjetkG7[-Z;c^<Zn=@J'j6`\9d3s'GOgYS52`e#IL:IkS:@CUGIRlu5h(YL!3u_m+6J*P+g";Lln'#m&=ZmqG)W=Ke5:WE/5WB1[O.;^q4UFO;_C@3J2JBMMa!tH,khp<kgdDj:>?5)<dXHBr2`rs?4'u`'peUV9oi2;8l2ghRtI0]$HniniAEY48Q):4C(2(b&^0Mp]6RO'44UXl(RZ8)Q&uq1.YE@P4j?Mo&5LBIi4Bl]g/h@Z$">F*DJ*2O/k/0Y5O_o=SnBOiL9#R!$N^@$/@N=SG%MTpHbEa(HI(70Dj84U/c0uJlsM0AFM:$V9X2*$hTCM+6>,jA5ub^r5e&$3BEisr!.R^P0Ye/(Wd6K]L>PIWcns7l'\O\-\R?hFh!J<n5=T6-kUUal9l=tOiiAneG^MAs@WIp\S8O$]"-LdCIePe<?'RYqQ,$lTbG0=CN>Zj]3M2m6IQ'8"VaP1;&P:SB':EJZHCN'QRp.?599K3q/5i[S$]O877G#`a$Nu?Gf#e"LOssfNB0mISk)c=79*!ft+uu-LGm<CRc907:CrBE_d"GDoOgL'R=_];)5QSmGh*;(CDY_^;72f%--&j6+p#T:!AM>8`%^8l0,ck!R#gBhD?Vh+o?Up_++G(AM8cVQC:^K6D]C(7s@Zct-0$tM?OIAj'^_YY>s6Ki'`5%N1c-+^<%B:+T'MGnQ6Z=M0cK4E?%>X-)gZ`"A@ElnVVT)@Fk3Vi@=5DuclG)9(D45s^N8pnc9Qmr]_]b+e6$C8^U6bfe%HS")^-skIg&_5UdC5))3EAR'h'15C8um>71K<HmS8&KO0I_@`<%&EFk903,9]T%3r1rf[ZFZt)[;37^Yh$D/r\#o^lT_Nh3;n6\jsmNb_9^H7l%AIXVf?&l0'g@eW)U\d)o/?El(S+!$tSHQ@/J=T+ghu<q4lm3n?S%JiEQkg(%eKf"[=$]f,?_sFO)(@QG*P_+IH(Z'#s0uL`,K]gEf,6aQ*]F,V,$%)`+_1m;X#+!qdRuF#dZ@#slK8(0,j+:YPP;Lg'*^Mb<EU'L"!SH>N5(SMV!`bFBG'P:Xgs8S:uBIF?uP8@#g%#$Ff>3ER%F^SEH>1pr'ha!Bb[%##1=en-7l8=#oDQ/3kL,Ak6:-.6Ci0tuC&%:nOu\U^PF8kes+=?W=8P@_GcF=Sk9[msWS&_@Y)*qKU("o;D>B@FClI9_!_;(2*mm=XQH-,T=!aX-#iaRsb[Jb7_<H[9)2T''VWnt0R8`aj@O]&uS6U^k&/_2:DCeE700JbNt@r:CXf#Xp7QPq0;B*K#Z2\2XZk]0I-o2-Etm=)a;:TQq[0#R,bmWVkr#(gXQSI-#\"/;]H>ff_'hg'YTQEdX<Fc_Wq`BG,!K#YTd+;2iO/.9!,T@o0.2eGR+J3?Tc%[a?L=h_2T&@6e-&=g^eUl:)T_-E)^#4B]FLB+VT>hY3Am;afo'#7-E6R,':ZBTlju'kB%rM9EtJ<5r/3O38,QU$T`LUsgr-<S_n:pFg#WS&t>u"n9^Oe)Snqi`<->>JU=R'NHGoMr[psoD7Lp:PVft0RU='BsEl`/>&[S5cG,H7R]?d'TiC1>1=*./lWY"rt,9n*Mk4:b/Rn_(lV:-bulK8`qHO&ELY9gXO#<5YWL#5:n*XB`iNA5N-/+3HX2s8!\<9)(59MZk-'ZM-8M2:BMj6X4lo]kM.,gK@Ar*lPu0AmqFP#"B3bV/2:Ga14)s;-hW.b&_-$uML*tpLf@tu.'H7h:B9dL!%TNZk(/ACN@b8R!7;uU*`;>+_g>"!7W^6U(M5+RGpPcL2<[4aA_ZaE`=`,R65AAX-)D.3c\%*sZkKeoBr\NtX!!U1%bNLU!K-TB[B2?uAAJ(-iI'Ec0!/kXVB4EY^70.'#IS>0,U'V9*TkP_e8-L#<p*iuS$4?s7+k4@2qA<4NB-/@3rQ%/l/?Pu)OON_V=Y/k8"i$>&J2JsZ8BXGso]G)mh:9cnT.Ue/`f>[2c[nTs9T$e>(lPn(:-BB[#j6JNs344tS&]rP\VM(sR1>T,&ojsAU1i[Dg^=K6EeKpLnj]\p_`L;u7uBW9\Yj_S7?:KZmNM.`Nu74p&-U?4"po&'di<MprdN8Zlof_-<-KFq>!I$BI'Y$]/3KK:g6DO@X#+7Q$;LB_YP<hjqH^"DX0[2kZ`[d+NXtJ6hVZ^=HEcp0([c7j(=V):"W2phak/Q+bY$Mn2,SYP7GCm<JbMZI-0fS)<uoN`V]>KI9]LsFd@FnuPJ?fU\G>UqVIdqpBBqYh+bi<=1-40;^UA<!A+?":onkp8Z<_pXmR+FEr!`^Pbd)OCj1epMR=`UD.[b`8d0Ub/9D$%@b:CsZ4g-9?f=FH=Beo%RI=?24iUl^5CB#G!^V7%lq8:b%en4q4lFWB3m[\kq3O.!2^SaKhCHJ9fEU2Je\qg#Vg5o9o[PNf[-bt/UXR0(.<<RP-9pOki(jc`qAuU`Rd#h2_'GmsP=eh"AH/%RCC\esKMNfYu5]IHQSo@u")\29,Bn*UEl,EZ&I]ND6~>endstream
 endobj
 xref
-0 7
+0 22
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000000321 00000 n 
-0000000396 00000 n 
+0000000073 00000 n 
+0000000125 00000 n 
+0000000232 00000 n 
+0000000344 00000 n 
+0000000522 00000 n 
+0000000698 00000 n 
+0000000878 00000 n 
+0000001073 00000 n 
+0000001253 00000 n 
+0000001434 00000 n 
+0000001614 00000 n 
+0000001822 00000 n 
+0000001900 00000 n 
+0000002088 00000 n 
+0000002287 00000 n 
+0000002479 00000 n 
+0000002672 00000 n 
+0000002971 00000 n 
+0000003041 00000 n 
+0000003332 00000 n 
+0000003393 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/ID 
+[<f473a4445b5ce7d83533de35b0337aa5><f473a4445b5ce7d83533de35b0337aa5>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 19 0 R
+/Root 18 0 R
+/Size 22
+>>
 startxref
-1566
+6967
 %%EOF

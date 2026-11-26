@@ -5,10 +5,16 @@
 
 import { initCRT } from './crt.js';
 import { scramble } from './fx.js';
+import { flap } from './flap.js';
 import { playStatic } from './sound.js';
-import { bittorrentScreen } from './screens.js';
+import { bittorrentScreen, rippleScreen, chatWrappedScreen, freezeScreen } from './screens.js';
 
-const SCREENS = { bittorrent: bittorrentScreen };
+const SCREENS = {
+  bittorrent: bittorrentScreen,
+  ripple: rippleScreen,
+  chatwrapped: chatWrappedScreen,
+  freeze: freezeScreen,
+};
 
 const FW = 1024;
 const FH = 768;
@@ -25,6 +31,7 @@ export function initCases(root) {
       year: li.dataset.year || '',
       image: li.dataset.image || '',
       video: li.dataset.video || '',
+      live: li.dataset.live || '',
       screen: SCREENS[li.dataset.screen] || null,
       hue: Number(li.dataset.hue ?? 225),
     };
@@ -36,7 +43,7 @@ export function initCases(root) {
     guide: true,
     title: 'Channel guide',
     href: '/resume.pdf',
-    desc: 'You found the hidden channel. Press 1 to 4 to tune in, or open the résumé from here.',
+    desc: `You found the hidden channel. Press 1 to ${items.length} to tune in, or open the résumé from here.`,
     tags: ['Channel 00'],
     year: '',
   };
@@ -50,6 +57,7 @@ export function initCases(root) {
     tags: root.querySelector('.js-tags'),
     explore: root.querySelector('.js-explore'),
     exploreLabel: root.querySelector('.js-explore .btn-explore__label'),
+    live: root.querySelector('.js-live'),
     channel: root.querySelector('.js-channel'),
     counter: root.querySelector('.js-counter'),
     year: root.querySelector('.js-year'),
@@ -237,15 +245,28 @@ export function initCases(root) {
     el.tags.textContent = tags;
     if (el.desc) el.desc.textContent = item.desc;
     el.explore.href = item.href;
+    if (el.live) {
+      el.live.hidden = !item.live;
+      if (item.live) el.live.href = item.live;
+    }
     if (el.exploreLabel) el.exploreLabel.textContent = item.guide ? 'Résumé' : 'Explore';
     const ch = i < 0 ? 0 : i + 1;
-    el.channel.textContent = pad(ch);
-    el.counter.textContent = `${pad(ch)} / ${pad(items.length)}`;
-    el.year.textContent = item.year || '----';
+    if (animate) {
+      flap(el.channel, pad(ch));
+      flap(el.counter, `${pad(ch)} / ${pad(items.length)}`);
+      flap(el.year, item.year || '----');
+    } else {
+      el.channel.textContent = pad(ch);
+      el.counter.textContent = `${pad(ch)} / ${pad(items.length)}`;
+      el.year.textContent = item.year || '----';
+    }
   }
+
+  const listeners = [];
 
   async function go(i, { silent = false } = {}) {
     index = i < 0 ? -1 : (i + items.length) % items.length;
+    listeners.forEach((fn) => fn(index));
     if (!silent) playStatic();
     const mine = ++token;
     const src = await compose(index);
@@ -297,8 +318,11 @@ export function initCases(root) {
   // warm the image cache for the rest
   items.forEach((it) => it.image && loadImage(it.image));
 
+  const hint = root.querySelector('.tv__hint');
+  if (hint) hint.textContent = `turn to tune · 1–${items.length} · / menu`;
+
   writeMeta(0, false);
   go(0, { silent: true });
 
-  return { go: (i) => go(i) };
+  return { go: (i) => go(i), items, onChange: (fn) => listeners.push(fn) };
 }

@@ -90,7 +90,7 @@
       </section>
 
       <!-- MARQUEE -->
-      <div class="marquee" aria-hidden="true">
+      <div class="marquee js-ticker" aria-hidden="true">
         <div class="marquee__track">
           <span>Large language models</span><i>✦</i><span>AI agents</span><i>✦</i><span>Multi-agent systems</span><i>✦</i><span>Emergent communication</span><i>✦</i><span>Backend engineering</span><i>✦</i><span>Data structures &amp; algorithms</span><i>✦</i><span>Applied research</span><i>✦</i>
           <span>Large language models</span><i>✦</i><span>AI agents</span><i>✦</i><span>Multi-agent systems</span><i>✦</i><span>Emergent communication</span><i>✦</i><span>Backend engineering</span><i>✦</i><span>Data structures &amp; algorithms</span><i>✦</i><span>Applied research</span><i>✦</i>
@@ -104,7 +104,7 @@
           <i class="hud__corner hud__corner--bl"></i><i class="hud__corner hud__corner--br"></i>
           <span class="hud__tl">CH <b class="js-channel">01</b></span>
           <span class="hud__bl">[ <span class="js-year">2026</span> ]</span>
-          <span class="hud__br">[ <span class="js-counter">01 / 04</span> ]</span>
+          <span class="hud__br">[ <span class="js-counter">01 / 08</span> ]</span>
         </div>
 
         <button class="sound mono" type="button" aria-pressed="false" data-cursor="Sound">
@@ -127,8 +127,14 @@
               </div>
               <div class="tv__panel mono">
                 <span class="tv__brand">cobalt·9</span>
-                <span class="tv__hint">0–5 tune · E email · R résumé</span>
-                <span class="tv__controls"><i class="tv__led"></i><i class="tv__knob"></i><i class="tv__knob"></i></span>
+                <span class="tv__hint">turn to tune · 1–8 · / menu</span>
+                <span class="tv__controls">
+                  <i class="tv__led"></i><i class="tv__knob"></i>
+                  <span class="knob" role="slider" tabindex="0" aria-label="Channel" data-cursor="Turn">
+                    <svg class="knob__ticks" viewBox="0 0 44 44" aria-hidden="true"></svg>
+                    <i class="knob__cap" aria-hidden="true"></i>
+                  </span>
+                </span>
               </div>
             </div>
             <div class="tv__shadow"></div>
@@ -138,12 +144,15 @@
         </div>
 
         <div class="cases__meta" aria-live="polite">
-          <p class="cases__tags mono js-tags">[ Android ] [ Go ] [ Real-time ]</p>
-          <h3 class="cases__title js-title">FogLink</h3>
+          <p class="cases__tags mono js-tags">[ Web Audio ] [ DSP ] [ TypeScript ]</p>
+          <h3 class="cases__title js-title">Ripple</h3>
           <p class="cases__desc js-desc"></p>
-          <a class="btn-explore js-explore" href="https://github.com/beastb728/FogLink" target="_blank" rel="noopener" data-cursor="GitHub">
+          <div class="cases__actions">
+          <a class="btn-explore js-explore" href="https://github.com/beastb728/ripple" target="_blank" rel="noopener" data-cursor="GitHub">
             <span class="btn-explore__label" data-scramble>Explore</span><span class="btn-explore__arrow" aria-hidden="true">→</span>
           </a>
+          <a class="btn-ghost cases__live js-live" href="#" target="_blank" rel="noopener" data-scramble data-cursor="Live" hidden>Live demo ↗</a>
+          </div>
         </div>
 
         <!--
@@ -156,22 +165,55 @@
             data-hue    colour of the placeholder screen (0–360)
         -->
         <ol class="cases__list">
+          <li data-tags="Web Audio, DSP, TypeScript" data-year="2026" data-screen="ripple"
+              data-desc="Wave at a laptop to scroll or pause, using only its own speaker and mic: an inaudible tone, and the Doppler shift off your hand. A prototype, tested in simulation and on one real laptop so far.">
+            <a href="https://github.com/beastb728/ripple">Ripple</a></li>
           <li data-tags="Android, Go, Real-time" data-year="2026" data-image="/work/foglink.jpg" data-video="/work/foglink.mp4"
               data-desc="Turns the phones already in cars into a fog collision-warning network. When a vehicle brakes hard, drivers up to 2 km behind hear a spoken alert in about 300 ms.">
             <a href="https://github.com/beastb728/FogLink">FogLink</a></li>
           <li data-tags="AI agents, A2A / MCP, Hedera x402" data-year="2026" data-image="/work/ezpc.jpg" data-video="/work/ezpc.mp4"
               data-desc="An AI agent that plans a gaming PC, haggles with shop agents and pays for its own data, but can only spend the allowance you approve. Team of four, ETHGlobal Mumbai.">
             <a href="https://github.com/beastb728/EzPC">EzPC</a></li>
+          <li data-tags="Privacy, Web Workers, Canvas" data-year="2026" data-screen="chatwrapped" data-live="https://beastb728.github.io/chat-wrapped/"
+              data-desc="Wrapped-style story cards and a party game made from a WhatsApp export. It all runs in your browser: once you pick the file, the page makes zero network requests.">
+            <a href="https://github.com/beastb728/chat-wrapped">Chat Wrapped</a></li>
           <li data-tags="Geospatial ML, XGBoost, Explainable AI" data-year="2026" data-image="/work/uhi.jpg"
               data-desc="Explains why parts of Delhi run hotter, using Landsat 8 data, a physics-aware XGBoost model and SHAP, then simulates how much greening and cool roofs would help.">
             <a href="https://github.com/beastb728/urban-heat-intelligence-platform">Urban Heat Intelligence</a></li>
-          <li data-tags="LLMs, React, Supabase" data-year="2026" data-image="/work/medsync.jpg"
-              data-desc="Takes a patient from first symptom to follow-up: AI triage, doctor matching, tele-consults with an AI scribe, and reports rewritten in plain language. Team of four.">
-            <a href="https://github.com/beastb728/medsync">MediSync</a></li>
+          <li data-tags="Chrome extension, MV3, Zero dependencies" data-year="2026" data-image="/work/scrollmeter.jpg"
+              data-desc="A Chrome extension that measures how far you physically scroll each day and compares it to landmarks. It keeps numbers per site on your device and sends nothing anywhere.">
+            <a href="https://github.com/beastb728/scroll-meter">Scroll Meter</a></li>
+          <li data-tags="WebSockets, Depth estimation, WebGL" data-year="2026" data-screen="freeze"
+              data-desc="Work in progress: friends' phones become a synced camera rig, capture the same instant, and you orbit the frozen moment in 3D. Runs on a laptop with no GPU; not yet tried on real phones.">
+            <a href="https://github.com/beastb728/freeze">Freeze</a></li>
           <li data-tags="Python, Networking, Peer-to-peer" data-year="2026" data-screen="bittorrent"
               data-desc="A BitTorrent client written from scratch in Python: bencode parsing, tracker peer discovery, the peer handshake, and pieces downloaded in 16 KB blocks and checked against their SHA-1 hashes.">
             <a href="https://github.com/beastb728/bittorrent-from-scratch">BitTorrent from scratch</a></li>
         </ol>
+
+        <!-- Programme guide: every repo listed in scripts/github.mjs (SHOWN), filled from /github.json -->
+        <div class="guide" data-reveal>
+          <div class="guide__bar mono">
+            <span>P100 · Programme guide</span>
+            <span class="guide__src">Live from <a href="https://github.com/beastb728" target="_blank" rel="noopener">github.com/beastb728</a></span>
+          </div>
+          <ol class="guide__list mono js-guide" aria-label="All projects">
+            <li class="guide__empty">Tuning in…</li>
+          </ol>
+          <p class="guide__foot mono">On air = on the TV above. Press a row to tune in or open the repo.</p>
+        </div>
+      </section>
+
+      <!-- NUMBERS: measured results, each from a project README -->
+      <section class="specs" aria-label="By the numbers">
+        <p class="mono label specs__label" data-reveal>Measured, not claimed</p>
+        <dl class="specs__grid">
+          <div data-reveal><dt class="mono">FogLink · median, stop to spoken alert</dt><dd><b data-count="323">323</b><small>ms</small></dd></div>
+          <div data-reveal><dt class="mono">FogLink · fewer vehicles in a pileup, simulated, 50 m fog</dt><dd><b data-count="91">91</b><small>%</small></dd></div>
+          <div data-reveal><dt class="mono">Urban heat · R², up from 0.61 baseline</dt><dd><b data-count="0.71" data-decimals="2">0.71</b><small>R²</small></dd></div>
+          <div data-reveal><dt class="mono">Chat Wrapped · requests after you pick a file</dt><dd><b>0</b><small>sent</small></dd></div>
+          <div data-reveal><dt class="mono">LeetCode · solutions synced to GitHub</dt><dd><b class="js-lc-specs" data-count="84">84</b><small>solved</small></dd></div>
+        </dl>
       </section>
 
       <!-- ABOUT: bento grid -->
@@ -184,7 +226,7 @@
         <div class="bento">
           <article class="card card--lead" data-reveal>
             <p class="mono label">Intro</p>
-            <p class="card__statement">I care about more than what a system does. I want to know <em>why</em> it works.</p>
+            <p class="card__statement">I rebuild things <em>from scratch</em> to see how they work.</p>
             <p class="card__text">
               I'm a third-year Computer Science student at The LNM Institute of Information Technology, Jaipur,
               working where artificial intelligence, software engineering and research-oriented development meet.
@@ -217,6 +259,7 @@
               <li>LLMs &amp; AI agents</li>
               <li>Multi-agent systems</li>
               <li>Emergent communication</li>
+              <li>Signal processing</li>
               <li>Backend &amp; systems</li>
               <li>Data structures &amp; algorithms</li>
               <li>Applied research</li>
@@ -226,9 +269,9 @@
           <article class="card card--how" data-reveal>
             <p class="mono label">How I work</p>
             <p class="card__text">
-              I like going past conventional app development to see how systems work inside: building AI-powered
-              applications, competing in hackathons, and experimenting with multi-agent intelligence. Every project
-              is a chance to learn, experiment and engineer.
+              I start from the protocol, the signal or the paper, build it myself, then measure it. A BitTorrent client
+              from the spec, Doppler sensing from raw microphone samples, agents that invent their own language. And
+              I write down what didn't work, because that's usually the interesting part.
             </p>
             <p class="card__pillars mono">Fundamentals <i>✦</i> Implementation <i>✦</i> Explaining why</p>
           </article>
@@ -254,11 +297,11 @@
             <p class="mono label">Competitive programming</p>
             <div class="cp">
               <a class="cp__row" href="https://codeforces.com/profile/specialcoin" target="_blank" rel="noopener">
-                <span class="mono">Codeforces</span><b class="js-cf-rating">—</b><small class="mono js-cf-rank">rating</small>
+                <span class="mono js-cf-label">Codeforces</span><b class="js-cf-rating">—</b><small class="mono js-cf-rank">rating</small>
               </a>
-              <!-- shown automatically once data-lc-solved above has a number; put the profile URL in href -->
-              <a class="cp__row cp__row--lc" href="#" target="_blank" rel="noopener">
-                <span class="mono">LeetCode</span><b class="js-lc-solved">—</b><small class="mono">solved</small>
+              <!-- count comes from /github.json (folders in the leetcode repo); data-lc-solved overrides it -->
+              <a class="cp__row cp__row--lc" href="https://github.com/beastb728/leetcode" target="_blank" rel="noopener">
+                <span class="mono">LeetCode · synced to GitHub</span><b class="js-lc-solved">—</b><small class="mono">solved</small>
               </a>
             </div>
           </article>
@@ -295,15 +338,31 @@
             <i class="milestone__node"></i>
             <div class="milestone__body">
               <h3>Building with AI</h3>
-              <p>AI-powered applications and hackathons. Turning ideas into working systems.</p>
+              <p>First AI apps and hackathons, including retrieval-augmented search over medical documents.</p>
             </div>
           </li>
           <li class="milestone">
-            <span class="milestone__year">Now</span>
+            <span class="milestone__year">2026<small>Jun</small></span>
             <i class="milestone__node"></i>
             <div class="milestone__body">
-              <h3>Multi-agent research</h3>
-              <p>Exploring multi-agent intelligence and emergent communication between agents.</p>
+              <h3>From scratch</h3>
+              <p>A BitTorrent client written from the protocol up, and a physics-constrained model of Delhi's urban heat.</p>
+            </div>
+          </li>
+          <li class="milestone">
+            <span class="milestone__year">2026<small>Sep</small></span>
+            <i class="milestone__node"></i>
+            <div class="milestone__body">
+              <h3>Agents that talk</h3>
+              <p>Trained sender and receiver agents to invent a two-symbol language, against a no-communication baseline, and scored how compositional it became. <a href="https://github.com/beastb728/emergent-language" target="_blank" rel="noopener">Code →</a></p>
+            </div>
+          </li>
+          <li class="milestone">
+            <span class="milestone__year">2026<small>Nov</small></span>
+            <i class="milestone__node"></i>
+            <div class="milestone__body">
+              <h3>ETHGlobal, FogLink, Ripple</h3>
+              <p>Built EzPC with a team of four at ETHGlobal Mumbai, released FogLink 1.0, and heard Ripple's tone come back on a real laptop for the first time.</p>
             </div>
           </li>
           <li class="milestone is-future">
@@ -411,6 +470,57 @@
               <a class="note__link mono" href="https://github.com/beastb728/EzPC" target="_blank" rel="noopener" data-scramble>Read the repo ↗</a>
             </div>
           </details>
+
+          <details class="note" data-reveal>
+            <summary>
+              <span class="note__n mono">04</span>
+              <span class="note__title">Teaching a gesture detector when not to listen</span>
+              <span class="note__meta mono">Ripple · 2 min</span>
+              <i class="note__icon" aria-hidden="true"></i>
+            </summary>
+            <div class="note__body">
+              <p>
+                Ripple plays an inaudible 18–21 kHz tone through a laptop's speaker and listens for the Doppler shift off a
+                moving hand. Against a physics simulation it worked. The first test on a real laptop was more useful.
+              </p>
+              <p>
+                At 20.5 kHz the tone came back 32–38 dB above the room noise and nothing false fired. At 19 kHz it came
+                back at only 24–25 dB, and the first version fired seven false gestures in twelve seconds. So now there
+                is a floor: below 30 dB of signal, Ripple recognises nothing and reports the signal as weak.
+              </p>
+              <p>
+                A second session had the same 20.5 kHz tone arrive about 20 dB weaker at identical settings. Any single
+                frequency can fall into a fade depending on where things sit, so the engine now hops to another tone if
+                the signal stays weak for two seconds. Waving at it with a real hand is the next experiment.
+              </p>
+              <a class="note__link mono" href="https://github.com/beastb728/ripple" target="_blank" rel="noopener" data-scramble>Read the repo ↗</a>
+            </div>
+          </details>
+
+          <details class="note" data-reveal>
+            <summary>
+              <span class="note__n mono">05</span>
+              <span class="note__title">Proving a web page uploaded nothing</span>
+              <span class="note__meta mono">Chat Wrapped · 2 min</span>
+              <i class="note__icon" aria-hidden="true"></i>
+            </summary>
+            <div class="note__body">
+              <p>
+                Chat Wrapped turns a WhatsApp export into story cards. Nobody should have to hand their group chat to a
+                server for that, so it runs entirely in the browser: an 80-line zip reader on top of DecompressionStream,
+                and parsing in a Web Worker so a 100,000-message chat doesn't freeze the page.
+              </p>
+              <p>
+                "Nothing is uploaded" is easy to write on a landing page. Here the browser enforces it: the Content
+                Security Policy only allows connections to an optional visit counter, which starts at page load along with
+                the worker. After you pick a file the page makes zero requests, and a badge counts them live so you can check.
+              </p>
+              <p>
+                The cards themselves carry counts, names, emojis and single signature words, never message text.
+              </p>
+              <a class="note__link mono" href="https://github.com/beastb728/chat-wrapped" target="_blank" rel="noopener" data-scramble>Read the repo ↗</a>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -436,9 +546,20 @@
         <a href="https://leetcode.com/u/YOUR-HANDLE/" target="_blank" rel="noopener" data-scramble>LeetCode</a> -->
         <a href="https://codeforces.com/profile/specialcoin" target="_blank" rel="noopener" data-scramble>Codeforces</a>
         <a href="/resume.pdf" target="_blank" rel="noopener" data-scramble>Résumé</a>
+        <button class="footer__menu js-menu-open" type="button" data-scramble>Menu ( / )</button>
       </nav>
       <a href="#top" data-scramble>Back to top ↑</a>
     </footer>
+
+    <dialog class="palette" aria-label="Command menu">
+      <form method="dialog" class="palette__form">
+        <label class="palette__prompt mono" for="palette-input">ishaan@portfolio:~$</label>
+        <input id="palette-input" class="palette__input" type="text" autocomplete="off" spellcheck="false"
+               placeholder="type a command, e.g. resume, ripple, email" role="combobox" aria-expanded="true" aria-controls="palette-list" />
+      </form>
+      <ul id="palette-list" class="palette__list" role="listbox"></ul>
+      <p class="palette__foot mono">↑↓ move · Enter run · Esc close</p>
+    </dialog>
 
     <script type="module" src="/src/main.js"></script>
   </body>

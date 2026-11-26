@@ -3,6 +3,11 @@ import { initGradient } from './gradient.js';
 import { initCases } from './cases.js';
 import { initIntro, initCursor, initScramble } from './fx.js';
 import { initSound } from './sound.js';
+import { initGitHub } from './github.js';
+import { initPalette } from './palette.js';
+import { initKnob } from './knob.js';
+import { initRail } from './rail.js';
+import { initTrace } from './trace.js';
 
 document.documentElement.classList.add('js');
 
@@ -45,8 +50,11 @@ if (tcEl) {
 
 /* ---------- work section ---------- */
 
-const cases = document.querySelector('.cases');
-if (cases) initCases(cases);
+const casesEl = document.querySelector('.cases');
+const cases = casesEl ? initCases(casesEl) : null;
+initGitHub({ cases });
+initPalette({ cases });
+initKnob(document.querySelector('.knob'), cases);
 
 /* ---------- smooth scroll ---------- */
 
@@ -59,8 +67,9 @@ function onScroll(y) {
   hero?.style.setProperty('--hero-p', p.toFixed(3));
 }
 
+let lenis = null;
 if (!reduceMotion) {
-  const lenis = new Lenis({ autoRaf: true, anchors: true, lerp: 0.1 });
+  lenis = new Lenis({ autoRaf: true, anchors: true, lerp: 0.1 });
   lenis.on('scroll', ({ scroll }) => onScroll(scroll));
   // honour deep links like /#about once layout has settled
   if (location.hash && document.querySelector(location.hash)) {
@@ -175,8 +184,14 @@ if (cp) {
       .then(({ status, result }) => {
         const u = status === 'OK' && result?.[0];
         if (!u) return;
-        cp.querySelector('.js-cf-rating').textContent = u.rating ?? 'Unrated';
-        if (u.maxRating) cp.querySelector('.js-cf-rank').textContent = `max ${u.maxRating}`;
+        // lead with the best rating reached; the current one sits underneath
+        if (u.maxRating) {
+          cp.querySelector('.js-cf-rating').textContent = u.maxRating;
+          cp.querySelector('.js-cf-rank').textContent = `max · ${u.maxRank || ''}`.trim();
+          cp.querySelector('.js-cf-label').textContent = `Codeforces · now ${u.rating}`;
+        } else {
+          cp.querySelector('.js-cf-rating').textContent = u.rating ?? 'Unrated';
+        }
       })
       .catch(() => {});
   }
@@ -190,39 +205,22 @@ if (localTime) {
   setInterval(tick, 15_000);
 }
 
-/* ---------- journey: rail fills and milestones light up as you scroll ---------- */
+/* ---------- journey: a scope trace drawn as you scroll ---------- */
 
 const timeline = document.querySelector('.timeline');
-if (timeline) {
-  const stones = [...timeline.querySelectorAll('.milestone')];
-  let ticking = false;
-  let near = false;
+if (timeline) initTrace(timeline);
 
-  const update = () => {
-    ticking = false;
-    const r = timeline.getBoundingClientRect();
-    const mark = window.innerHeight * 0.6; // the "reading line"
-    const p = Math.min(Math.max((mark - r.top) / r.height, 0), 1);
-    timeline.style.setProperty('--p', p.toFixed(3));
-    for (const s of stones) {
-      s.classList.toggle('is-on', s.getBoundingClientRect().top + 16 < mark);
-    }
-  };
-  const request = () => {
-    if (near && !ticking) {
-      ticking = true;
-      requestAnimationFrame(update);
-    }
-  };
+/* ---------- section rail ---------- */
 
-  // only do work while the timeline is near the viewport
-  new IntersectionObserver(([e]) => {
-    near = e.isIntersecting;
-    if (near) request();
-  }, { rootMargin: '20% 0px' }).observe(timeline);
-  window.addEventListener('scroll', request, { passive: true });
-  window.addEventListener('resize', request, { passive: true });
-}
+initRail({
+  scrollTo: (target, immediate) => {
+    if (lenis) lenis.scrollTo(target, { immediate, force: true });
+    else {
+      const y = typeof target === 'number' ? target : target.getBoundingClientRect().top + scrollY;
+      scrollTo({ top: y, behavior: immediate || reduceMotion ? 'instant' : 'smooth' });
+    }
+  },
+});
 
 /* ---------- keyboard shortcuts: E = email, R = résumé ---------- */
 
@@ -238,7 +236,8 @@ window.addEventListener('keydown', (e) => {
 
 const updated = document.querySelector('.js-updated');
 if (updated) {
-  updated.textContent = new Date(document.lastModified).toLocaleDateString('en-GB', {
+  // build time, not document.lastModified (the host reports the request time for that)
+  updated.textContent = new Date(__BUILD_DATE__).toLocaleDateString('en-GB', {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
@@ -257,4 +256,33 @@ if (weight) {
   };
   if (document.readyState === 'complete') setTimeout(measure, 500);
   else window.addEventListener('load', () => setTimeout(measure, 500));
+}
+
+/* ---------- numbers strip: count up once when it scrolls in ---------- */
+
+const counters = document.querySelectorAll('[data-count]');
+if (counters.length && !reduceMotion) {
+  const cio = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        cio.unobserve(e.target);
+        const el = e.target;
+        const to = Number(el.dataset.count);
+        const dp = Number(el.dataset.decimals || 0);
+        const start = performance.now();
+        const dur = 1100;
+        const step = (now) => {
+          const t = Math.min((now - start) / dur, 1);
+          const v = to * (1 - Math.pow(1 - t, 3));
+          el.textContent = v.toFixed(dp);
+          if (t < 1) requestAnimationFrame(step);
+          else el.textContent = el.dataset.count; // final value, exactly as written
+        };
+        requestAnimationFrame(step);
+      }
+    },
+    { threshold: 0.6 },
+  );
+  counters.forEach((c) => cio.observe(c));
 }

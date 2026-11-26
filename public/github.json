@@ -1,0 +1,215 @@
+{
+  "user": "beastb728",
+  "generated": "2026-11-25T16:15:56.849Z",
+  "leetcodeSolved": 84,
+  "repos": [
+    {
+      "name": "ripple",
+      "description": "Touchless gestures for any laptop using only sound. Wave to scroll, pause, skip or turn a page: no camera, no extra hardware. Web Audio Doppler sensing with a library, Chrome extension and demo game.",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-11-16T15:48:51Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/ripple",
+      "lastCommit": {
+        "message": "Ripple: touchless gestures for any laptop, using only sound",
+        "date": "2026-11-16T15:48:32Z"
+      }
+    },
+    {
+      "name": "FogLink",
+      "description": "Phone-based collision warning network for fog on Indian expressways. When a vehicle ahead brakes hard or stops, drivers behind it on the same carriageway get a spoken alert in about 300 ms. Kotlin Android app, Go WebSocket relay, JavaScript traffic simulator and live dashboard, OpenStreetMap road data. No accounts, no location history.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-11T10:11:41Z",
+      "homepage": "https://foglink-relay.fly.dev",
+      "url": "https://github.com/beastb728/FogLink",
+      "lastCommit": {
+        "message": "FogLink 1.0.0",
+        "date": "2026-11-11T10:11:30Z"
+      }
+    },
+    {
+      "name": "EzPC",
+      "description": "AI agent that plans a gaming PC, negotiates and pays for its own data with x402 on Hedera, and can only spend the allowance you approve. Built at ETHGlobal Mumbai 2026.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-11T13:57:58Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/EzPC",
+      "lastCommit": {
+        "message": "README: banner, demo GIF, framed screenshots, feature and team grids",
+        "date": "2026-11-11T13:10:34Z"
+      }
+    },
+    {
+      "name": "chat-wrapped",
+      "description": "Private, in-browser Wrapped for your WhatsApp chats. Nothing is uploaded.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-24T03:20:16Z",
+      "homepage": "https://beastb728.github.io/chat-wrapped/",
+      "url": "https://github.com/beastb728/chat-wrapped",
+      "lastCommit": {
+        "message": "Always fetch the latest files instead of a 10-minute-old cached copy",
+        "date": "2026-11-24T03:20:14Z"
+      }
+    },
+    {
+      "name": "urban-heat-intelligence-platform",
+      "description": "Geospatial AI platform for urban heat hotspot detection, driver attribution, and optimization of cooling interventions using explainable machine learning.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushed_at": "2026-06-15T07:52:02Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/urban-heat-intelligence-platform",
+      "lastCommit": {
+        "message": "Finalize v1.0 release with Streamlit dashboard and intervention simulator",
+        "date": "2026-06-15T07:51:49Z"
+      }
+    },
+    {
+      "name": "freeze",
+      "description": "Work in progress: turn your friends' phones into a synced camera rig and orbit the frozen moment in 3D. No GPU, no app install.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-12T19:25:37Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/freeze",
+      "lastCommit": {
+        "message": "Freeze: phones as a synced camera rig with a 3D orbit viewer",
+        "date": "2026-11-12T19:25:27Z"
+      }
+    },
+    {
+      "name": "scroll-meter",
+      "description": "Chrome extension that measures how far you scroll and turns it into funny real-world comparisons",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-24T03:16:07Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/scroll-meter",
+      "lastCommit": {
+        "message": "Fix site chips: request *:// patterns the manifest actually allows",
+        "date": "2026-11-24T03:16:06Z"
+      }
+    },
+    {
+      "name": "bittorrent-from-scratch",
+      "description": "A BitTorrent client built from scratch in Python that implements the BitTorrent protocol end-to-end, including torrent parsing, peer discovery, handshakes, piece downloading, and SHA-1 verification.",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-06-11T12:51:23Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/bittorrent-from-scratch",
+      "lastCommit": {
+        "message": "Added LICENSE.",
+        "date": "2026-06-11T12:51:00Z"
+      }
+    },
+    {
+      "name": "medsync",
+      "description": "AI-powered healthcare platform: symptom triage, doctor matching, booking, tele-consultation with an AI scribe, plain-language reports, and medication tracking.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-11T13:55:32Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/medsync",
+      "lastCommit": {
+        "message": "docs: add MIT license, team credits, and acknowledgements",
+        "date": "2026-11-11T13:50:14Z"
+      }
+    },
+    {
+      "name": "emergent-language",
+      "description": "Agents learn to talk: a DQN sender and receiver invent a two-symbol language",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-09-15T17:56:19Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/emergent-language",
+      "lastCommit": {
+        "message": "V1.9.2: train true two-symbol communication",
+        "date": "2026-09-15T17:56:14Z"
+      }
+    },
+    {
+      "name": "AI-Hunger-Games",
+      "description": "Multi-agent simulation where LLM contestants form alliances, betray each other and make stories",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-06-06T04:05:25Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/AI-Hunger-Games",
+      "lastCommit": {
+        "message": "Initial MVP: AI Hunger Games",
+        "date": "2026-06-06T04:04:43Z"
+      }
+    },
+    {
+      "name": "CognitiveArena",
+      "description": "AGORA: four AI personalities debate a question, critique each other and synthesise one answer",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-04-03T18:35:55Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/CognitiveArena",
+      "lastCommit": {
+        "message": "Initial commit",
+        "date": "2026-04-03T18:34:42Z"
+      }
+    },
+    {
+      "name": "rag-debugger",
+      "description": "Evaluation framework for RAG pipelines: retrieval quality, grounding and hallucination risk",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-03-03T09:24:52Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/rag-debugger",
+      "lastCommit": {
+        "message": "Refactor README: improved structure and formatting",
+        "date": "2026-03-03T09:24:46Z"
+      }
+    },
+    {
+      "name": "rag-memory",
+      "description": "Local semantic search and chat over your own files, with Ollama and ChromaDB",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-03-06T07:18:16Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/rag-memory",
+      "lastCommit": {
+        "message": "docs: add README and MIT license",
+        "date": "2026-03-06T06:56:17Z"
+      }
+    },
+    {
+      "name": "cyros",
+      "description": "CyrOS is an adaptive Linux-based operating environment for handheld gaming devices, built with Buildroot. It combines telemetry, workload-aware optimization, predictive power management, benchmarking, and gaming-aware scheduling to improve performance, battery life, and system reliability on embedded hardware.",
+      "language": "Shell",
+      "stars": 0,
+      "pushed_at": "2026-06-24T08:39:56Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/cyros",
+      "lastCommit": {
+        "message": "Add automatic profile management",
+        "date": "2026-06-24T08:39:54Z"
+      }
+    },
+    {
+      "name": "portfolio",
+      "description": "This site: a CRT work showcase with no framework",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-11T15:48:04Z",
+      "homepage": "",
+      "url": "https://github.com/beastb728/portfolio",
+      "lastCommit": {
+        "message": "Portfolio site: CRT work showcase, about, journey, notes, contact",
+        "date": "2026-11-11T15:46:11Z"
+      }
+    }
+  ]
+}
